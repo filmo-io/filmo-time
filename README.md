@@ -60,6 +60,7 @@ Clic derecho en el escritorio → **Editar widgets…** → busca **Filmo Time**
 
 - **A DeskTime,** con tu API key, para leer tus datos.
 - **Al ranking:** tu nombre, foto, porcentajes, prestigio, qué logros y cromos tienes y una copia semanal de tu progreso en Filmo Time. Tu API key se envía una sola vez para comprobar que la cuenta es de Filmo, y no se guarda.
+- **Al registro de diagnóstico,** en el mismo servidor, para poder comprobar los fallos que se reporten: el resumen de cada día que da DeskTime (horas, productividad, eficacia, llegada y salida), cuándo y con qué números se consigue cada logro, y qué app tiene el micrófono o qué cámara está encendida mientras cuenta como llamada. Nunca el sonido, la imagen ni los títulos de las ventanas. Se borra a los 120 días.
 - Nada más: las imágenes de los cromos se descargan sin enviar nada tuyo.
 
 La API key se guarda solo en tu Mac, en un archivo que únicamente puede leer tu usuario.
